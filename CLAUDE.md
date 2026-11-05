@@ -16,7 +16,7 @@ This repo is an Obsidian vault (`SW-ML-AI Engineering/`) of compressed AI/ML Eng
 4. If the user asks to see the structure of what is pending, read it from the plan; never invent titles.
 
 ## English practice: chat always, artifact as a plus
-The English Corner, recaps and vocabulary live **in the chat**, never inside vault notes, and the chat is never replaced. The `/learnenglish` skill (`.claude/skills/learnenglish/`) adds a live Artifact named `learnenglish` (map, tiny practice and words per note). It is a plus: update it only after the user runs `/learnenglish`. Once the user has run it in a session, keep adding one block to the page after each new note until the topic changes (then rebuild it from the template at the same URL). The same applies when reviewing a course or researching a topic.
+The English Corner, recaps and vocabulary live **in the chat**, never inside vault notes, and the chat is never replaced. The `/learnenglish` skill (global: `~/.claude/skills/learnenglish/`) adds a live Artifact named `learnenglish` (map, tiny practice and words per note). It is a plus: update it only after the user runs `/learnenglish`. Once the user has run it in a session, keep adding one block to the page after each new note until the topic changes (then rebuild it from the template at the same URL). The same applies when reviewing a course or researching a topic.
 
 ## Windows notes
 Paths over 260 characters need `core.longpaths=true`. Never use `:` or `/` in file names.
