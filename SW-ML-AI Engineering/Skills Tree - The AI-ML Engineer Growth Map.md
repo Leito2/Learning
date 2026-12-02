@@ -187,6 +187,7 @@
 | 🌿 | Real-time Feature Serving with Redis (online store, skew, latency budgets) | 09 > 43 |
 | 🌿 | High-Performance Serving (ONNX Runtime, Triton, shadow/champion-challenger) | 09 > 44 |
 | 🌿 | Grafana, SLOs & Latency Engineering (burn rates, load testing, LLM dashboards) | 09 > 45 |
+| 🌿 | ML Pipelines with KFP v2 and Vertex AI (components, kfp.local, evaluation gates, MLflow aliases) | 09 > 46 |
 | 🌿 | Testing ML Systems (data validation, model validation) | 05 > 28, [[SE extra]] > 03 |
 | 🌿 | CI/CD for ML (GitHub Actions, Argo, model pipelines) | 05 > 29, [[SE extra]] > 04 |
 | 🌿 | High-Throughput Inference (Go) | 13 > 06 > 02, 04 |

@@ -83,7 +83,7 @@ Bienvenido al índice completo de tu ruta de aprendizaje como **AI/ML Engineer**
 ├── 16 - NLP con Transformers (6)
 └── 17 - NLP Aplicado e Industria (5)
 
-09 - MLOps y Produccion (75+, +LangSmith, +BentoML, +Redis Feature Serving, +Triton/ONNX, +Grafana/Latency)
+09 - MLOps y Produccion (75+, +LangSmith, +BentoML, +Redis Feature Serving, +Triton/ONNX, +Grafana/Latency, +KFP v2/Vertex)
 ├── 18 - Experiment Tracking y Model Registry (7)
 ├── 19 - Feature Engineering y Feature Stores (6)
 ├── 20 - Deployment y Serving (6)
@@ -292,6 +292,7 @@ Misceláneo
 | 43 | [[09 - MLOps y Produccion/43 - Real-time Feature Serving with Redis/00 - Welcome to Real-time Feature Serving with Redis\|Real-time Feature Serving with Redis]] | 5 | ✅ NEW | 🇬🇧 |
 | 44 | [[09 - MLOps y Produccion/44 - High-Performance Model Serving - Triton and ONNX Runtime/00 - Welcome to High-Performance Model Serving\|High-Performance Model Serving — Triton and ONNX Runtime]] | 6 | ✅ NEW | 🇬🇧 |
 | 45 | [[09 - MLOps y Produccion/45 - Grafana and Latency Engineering for ML Systems/00 - Welcome to Grafana and Latency Engineering\|Grafana and Latency Engineering]] | 6 | ✅ NEW | 🇬🇧 |
+| 46 | [[09 - MLOps y Produccion/46 - ML Pipelines with KFP v2 and Vertex AI/00 - Welcome to ML Pipelines with KFP v2 and Vertex AI\|ML Pipelines with KFP v2 and Vertex AI]] | 6 | ✅ NEW | 🇬🇧 |
 | 11 | [[10 - Cloud, Infra y Backend/31 - FastAPI for ML/11 - Advanced Async Patterns - Cancellation, Debugging, and Testing\|Advanced Async Patterns (FastAPI 11)]] | 1 | ✅ NEW | 🇬🇧 |
 | 06 | [[10 - Cloud, Infra y Backend/40 - Background Jobs and Workers for FastAPI/06 - Async Debugging in Production - Common Pitfalls and Detection\|Async Debugging in Production (Background 06)]] | 1 | ✅ NEW | 🇬🇧 |
 | 35 | [[09 - MLOps y Produccion/35 - LangSmith Deep Dive/00 - Welcome to LangSmith\|LangSmith Deep Dive]] | 8 | ✅ NEW | 🇬🇧 |

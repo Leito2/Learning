@@ -37,7 +37,7 @@ All new courses MUST prioritize the most modern, production-grade technologies.
 
 We are building an **Obsidian vault** (vault root: `C:\Users\Leito\Documents\Learning`, notes in `SW-ML-AI Engineering/`), a **Git repo** connected to `https://github.com/Leito2/Learning.git` (branch `master`). It holds compressed courses for an **AI/ML Engineer** path: **~990 notes in 17 areas, ~4,500 wikilinks**.
 
-**Current goal:** close the real-time ML + LLMOps gaps and back the CV with five measurable portfolio projects. The live plan is `Learning/PLAN - Cierre de Gaps y Proyectos.md` (Spanish): courses C1-C7, E1 (`06/19/07-09`) and C10 (`10/49` gRPC) done (~52 notes); **pending: C11 `09/46` KFP v2 + Vertex AI, E2 `06/20/08`, E3 `10/28/03-05` BigQuery, C8 `06/35` GraphRAG, C9 `07/20` Web Research Tooling** (~25 notes, one at a time, in that order, each right before the project that applies it).
+**Current goal:** close the real-time ML + LLMOps gaps and back the CV with five measurable portfolio projects. The live plan is `Learning/PLAN - Cierre de Gaps y Proyectos.md` (Spanish): courses C1-C7, E1 (`06/19/07-09`), C10 (`10/49` gRPC) and C11 (`09/46` KFP v2 + Vertex AI) done (~58 notes); **pending: E2 `06/20/08`, E3 `10/28/03-05` BigQuery, C8 `06/35` GraphRAG, C9 `07/20` Web Research Tooling** (~19 notes, one at a time, in that order, each right before the project that applies it).
 
 **Maintenance done 2026-10-06:** 1,543 broken wikilinks repaired (unresolved 37.5% → 6.6%); the remaining ~295 point to notes that were never written.
 
@@ -148,6 +148,7 @@ SW-ML-AI Engineering/
 │   └── 43 - Real-time Feature Serving with Redis (5 EN)
 │   └── 44 - High-Performance Model Serving - Triton and ONNX Runtime (6 EN)
 │   └── 45 - Grafana and Latency Engineering for ML Systems (6 EN)
+│   └── 46 - ML Pipelines with KFP v2 and Vertex AI (6 EN)
 │
 ├── 10 - Cloud, Infra/                  (64 notes: 20 Spanish + 44 English)
 │   ├── 22 - Cloud Computing        (6)

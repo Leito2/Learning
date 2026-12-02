@@ -62,7 +62,7 @@ Linux administration, JAX, TensorFlow, Azure y Kubernetes en los proyectos (ya h
 | GraphRAG, Neo4j, Graphiti | ❌ | `06/13/04` (1 nota) | **Curso nuevo (C8)** |
 | Búsqueda web para agentes (SearXNG, Crawl4AI, OpenAlex) | ❌ | — | **Curso nuevo (C9)** |
 | gRPC en producción (protobuf, `buf`, `grpc.aio`) | ✅ | `10/49` (7 notas) | **C10 hecho (2026-10-26)** |
-| KFP v2 y Vertex AI Pipelines | 🟡 | `09/26/01` (Kubeflow general, 1 nota) | **Curso nuevo (C11)**: KFP v2, `kfp.local`, Vertex |
+| KFP v2 y Vertex AI Pipelines | ✅ | `09/46` (6 notas) | **C11 hecho (2026-12-02)** |
 | Construir un gateway LLM (caché semántica, hedging, overload) | ✅ | `06/19/07-09` | **E1 hecho (2026-10-26)** |
 | Validación de jueces a escala | 🟡 | `06/20` | **Ampliación E2** |
 | BigQuery (costos, ingesta, analítica portable) | 🟡 | `10/28` (3 notas) | **Ampliación E3** |
@@ -165,7 +165,7 @@ Va **justo después de C1** para no perder el hilo.
 | E1 Ampliación `06/19` (gateway desde cero) | +3 | 🟠 2 | P0 |
 | E2 Ampliación `06/20` (validación de jueces) | +1 | 🟠 2 | P2 |
 | E3 Ampliación `10/28` (BigQuery) | +3 | 🟡 3 | P3 |
-| **Total** | **~52 hechas + 25 pendientes** | | |
+| **Total** | **~58 hechas + 19 pendientes** | | |
 
 ### C8 · `06/35 - GraphRAG and Knowledge Graph Engineering` 🟠 Prioridad 2 → P4
 El vault solo tiene una nota de GraphRAG (`06/13/04`) y menciones sueltas de Neo4j; Graphiti y LightRAG no aparecen.
@@ -204,7 +204,7 @@ Hoy solo hay una nota introductoria (`10/31/07`) y la comparación de `10/48/04`
 | 05 | Benchmarking REST vs gRPC | ghz y k6, open-loop, p95/p99, tamaño de payload y CPU; cómo leer el resultado cuando la inferencia domina |
 | 06 | Bridge to Project — Synchronous Scoring in P1 | Cheat sheet + hito M7c de P1 (`scoring.proto` ya en el repo) + checklist del experimento E11 |
 
-### C11 · `09/46 - ML Pipelines with KFP v2 and Vertex AI` 🟠 Prioridad 2 → P2, P3
+### C11 · `09/46 - ML Pipelines with KFP v2 and Vertex AI` ✅ (2026-12-02) → P2, P3
 Kubeflow solo aparece mencionado en el vault, sin curso propio.
 | # | Nota | Contenido clave |
 |---|---|---|
@@ -213,7 +213,7 @@ Kubeflow solo aparece mencionado en el vault, sin curso propio.
 | 02 | Running Pipelines Locally | `kfp.local` (DockerRunner y SubprocessRunner), MinIO como S3, datasets versionados y linaje |
 | 03 | Evaluation-Driven Pipelines | El ciclo evaluar → comparar umbrales → reentrenar o re-promptear → compuerta → promover; integración con MLflow |
 | 04 | Vertex AI Pipelines in Production | Ejecutar el mismo YAML en Vertex, cuentas de servicio, caching de pasos, costo por corrida y cómo mantenerlo en centavos |
-| 05 | Bridge to Project — The Quality Loop | Cheat sheet + hito M7b de P2 (`quality-loop` con judgekit + Laya) y su ejecución en Vertex en el M8 de P3 + checklist |
+| 05 | Bridge to Project — The Quality Loop | Cheat sheet + hito M7b de P2 (`quality-loop` con judgekit + Laya) y `rag-quality-loop` en el M7 de P3, ambos con `kfp.local`; Vertex queda compilado y documentado (sin free tier, P3 §16) + checklist |
 
 ### Ampliaciones de cursos existentes
 | ID | Curso | Notas nuevas | Contenido clave | Alimenta a |
@@ -277,7 +277,7 @@ Los cursos y los proyectos se intercalan: cada curso se escribe justo antes de u
 | **F2.9** ✅ | **C10** gRPC for ML Services (`10/49`) | 7 notas |
 | **F3** | **Implementar P1** | Repo P1 + README + resultados |
 | **F4** ✅ | C7 Decision Models (`06/34`) | 6 notas |
-| **F4.5** | **C11** KFP v2 + Vertex AI (`09/46`) y **E2** ampliación `06/20` | 6 + 1 notas |
+| **F4.5** | **C11** ✅ KFP v2 + Vertex AI (`09/46`) y **E2** ampliación `06/20` | 6 + 1 notas |
 | **F5** | **Implementar P2** | Repo P2 + README |
 | **F6** ✅ | C5 Token Streaming (`10/48`) | 5 notas |
 | **F6.5** | **E3** ampliación `10/28` (BigQuery) | +3 notas |
