@@ -65,7 +65,7 @@ Linux administration, JAX, TensorFlow, Azure y Kubernetes en los proyectos (ya h
 | KFP v2 y Vertex AI Pipelines | ✅ | `09/46` (6 notas) | **C11 hecho (2026-12-02)** |
 | Construir un gateway LLM (caché semántica, hedging, overload) | ✅ | `06/19/07-09` | **E1 hecho (2026-10-26)** |
 | Validación de jueces a escala | ✅ | `06/20/08` | **E2 hecho (2026-12-02)** |
-| BigQuery (costos, ingesta, analítica portable) | 🟡 | `10/28` (3 notas) | **Ampliación E3** |
+| BigQuery (costos, ingesta, analítica portable) | ✅ | `10/28/03-05` | **E3 hecho (2026-12-02)** |
 | Evidently, Langfuse, MCP, sandboxes, LangGraph, Harness/SDD, guardrails, DuckDB, Terraform | ✅ | `09/31`, `09/36`, `07/15`, `07/16`, `07/18`, `16`, `06/15`, `10/34`, `10/23` | Reutilizar |
 
 ---
@@ -165,7 +165,7 @@ Va **justo después de C1** para no perder el hilo.
 | E1 Ampliación `06/19` (gateway desde cero) | +3 | 🟠 2 | P0 |
 | E2 Ampliación `06/20` (validación de jueces) | +1 | 🟠 2 | P2 |
 | E3 Ampliación `10/28` (BigQuery) | +3 | 🟡 3 | P3 |
-| **Total** | **~59 hechas + 18 pendientes** | | |
+| **Total** | **~62 hechas + 15 pendientes** | | |
 
 ### C8 · `06/35 - GraphRAG and Knowledge Graph Engineering` 🟠 Prioridad 2 → P4
 El vault solo tiene una nota de GraphRAG (`06/13/04`) y menciones sueltas de Neo4j; Graphiti y LightRAG no aparecen.
@@ -220,7 +220,7 @@ Kubeflow solo aparece mencionado en el vault, sin curso propio.
 |---|---|---|---|---|
 | **E1** | `06/19 - LLM Gateway Patterns and LiteLLM` | `07 - Building an LLM Gateway from Scratch` · `08 - Semantic Caching Without False Hits` · `09 - Tail Latency and Overload Control` | (07) Arquitectura de un gateway propio: adapters, alias, presupuesto atómico con reserva y liquidación en Redis. (08) Namespaces, calibración del umbral con pares etiquetados, guardas léxicas, verificador, invalidación por tags. (09) Hedged requests, concurrencia adaptativa (AIMD), load shedding por prioridad, singleflight, cuotas salientes | P0 |
 | **E2** ✅ | `06/20 - RAG Evaluation Deep Dive` | `08 - Judge Validation and Evaluation at Scale` | Kappa juez↔humano, paneles de jueces, runner asíncrono con concurrencia acotada y reanudación, compuertas de calidad (lo que necesita `judgekit`) | P2 (P1, P3, P4) |
-| **E3** | `10/28 - BigQuery for ML` | `03 - Partitioning, Clustering and Cost Control` · `04 - Ingestion - Load Jobs vs Storage Write API` · `05 - Portable Analytics - DuckDB, sqlglot and Looker Studio` | (03) Particiones, clustering, `require_partition_filter`, `maximum_bytes_billed`, free tier y sandbox. (04) Cargas gratuitas vs streaming, esquemas, Terraform. (05) El mismo SQL en DuckDB para la CI, dashboards en Looker Studio | P3 |
+| **E3** ✅ | `10/28 - BigQuery for ML` | `03 - Partitioning, Clustering and Cost Control` · `04 - Ingestion - Load Jobs vs Storage Write API` · `05 - Portable Analytics - DuckDB, sqlglot and Looker Studio` | (03) Particiones, clustering, `require_partition_filter`, `maximum_bytes_billed`, free tier y sandbox. (04) Cargas gratuitas vs streaming, esquemas, Terraform. (05) El mismo SQL en DuckDB para la CI, dashboards en Looker Studio | P3 |
 
 ---
 
@@ -280,7 +280,7 @@ Los cursos y los proyectos se intercalan: cada curso se escribe justo antes de u
 | **F4.5** ✅ | **C11** KFP v2 + Vertex AI (`09/46`) y **E2** ampliación `06/20` | 6 + 1 notas |
 | **F5** | **Implementar P2** | Repo P2 + README |
 | **F6** ✅ | C5 Token Streaming (`10/48`) | 5 notas |
-| **F6.5** | **E3** ampliación `10/28` (BigQuery) | +3 notas |
+| **F6.5** ✅ | **E3** ampliación `10/28` (BigQuery) | +3 notas |
 | **F7** | **Implementar P3** (local → GCP solo en el test final) | Repo P3 + README |
 | **F7.5** | **C8** GraphRAG (`06/35`) → **C9** Web Research Tooling (`07/20`) → **Implementar P4** (M0 ✅ hecho el 2026-10-06) | 8 + 7 notas, repo P4 + README |
 | **F8** | Integración con el gateway + pruebas finales (el único momento con gasto) | Cifras finales del CV |

@@ -108,7 +108,7 @@ Bienvenido al índice completo de tu ruta de aprendizaje como **AI/ML Engineer**
 ├── 25 - Bases de Datos y Message Queues (6)
 ├── 26 - Databricks for ML (5 — English)
 ├── 27 - Apache Spark for ML (6 — English)
-├── 28 - BigQuery for ML (3 — English)
+├── 28 - BigQuery for ML (6 — English, +03-05 cost, ingestion, portable analytics)
 ├── 29 - Distributed ML Infrastructure (7 — English)
 ├── 30 - WebSockets and Real-Time ML (5 — English)
 ├── 31 - FastAPI for ML (11 — English, merged with 24)
@@ -308,7 +308,7 @@ Misceláneo
 | 25 | [[10 - Cloud, Infra y Backend/25 - Bases de Datos y Message Queues/00 - Bienvenida\|Bases de Datos y Message Queues]] | 6 | ✅ | 🇪🇸 |
 | 26 | [[10 - Cloud, Infra y Backend/26 - Databricks for ML/00 - Welcome to Databricks for ML\|Databricks for ML]] | 5 | ✅ | 🇬🇧 |
 | 27 | [[10 - Cloud, Infra y Backend/27 - Apache Spark for ML/00 - Welcome to Apache Spark for ML\|Apache Spark for ML]] | 6 | ✅ | 🇬🇧 |
-| 28 | [[10 - Cloud, Infra y Backend/28 - BigQuery for ML/00 - Welcome to BigQuery for ML\|BigQuery for ML]] | 3 | ✅ | 🇬🇧 |
+| 28 | [[10 - Cloud, Infra y Backend/28 - BigQuery for ML/00 - Welcome to BigQuery for ML\|BigQuery for ML]] | 6 | ✅ | 🇬🇧 |
 | 29 | [[10 - Cloud, Infra y Backend/29 - Distributed ML Infrastructure/00 - Welcome\|Distributed ML Infrastructure]] | 7 | ✅ | 🇬🇧 |
 | 30 | [[10 - Cloud, Infra y Backend/30 - WebSockets and Real-Time ML/00 - Welcome to WebSockets and Real-Time ML\|WebSockets and Real-Time ML]] | 5 | ✅ | 🇬🇧 |
 | 31 | [[10 - Cloud, Infra y Backend/31 - FastAPI for ML/00 - Welcome\|FastAPI for ML]] | 11 | ✅ MERGED (24→31) | 🇬🇧 |

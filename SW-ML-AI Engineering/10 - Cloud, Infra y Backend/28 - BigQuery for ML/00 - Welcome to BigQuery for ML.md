@@ -10,12 +10,16 @@ This course covers the architectural foundations of BigQuery as a data foundatio
 
 1. [[01 - BigQuery Architecture|BigQuery Architecture and ML Data Pipelines]]
 2. [[02 - BigQuery ML and GCP Ecosystem|BigQuery ML and the GCP ML Ecosystem]]
+3. [[10 - Cloud, Infra y Backend/28 - BigQuery for ML/03 - Partitioning, Clustering and Cost Control|Partitioning, Clustering and Cost Control]]
+4. [[10 - Cloud, Infra y Backend/28 - BigQuery for ML/04 - Ingestion - Load Jobs vs Storage Write API|Ingestion: Load Jobs vs Storage Write API]]
+5. [[10 - Cloud, Infra y Backend/28 - BigQuery for ML/05 - Portable Analytics - DuckDB, sqlglot and Looker Studio|Portable Analytics: DuckDB, sqlglot and Looker Studio]] (applied in P3 M6b)
 
 ---
 
 ## Learning Path
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#111113', 'primaryColor': '#18181b', 'primaryTextColor': '#ececee', 'primaryBorderColor': '#a1a1aa', 'lineColor': '#a1a1aa', 'secondaryColor': '#18181b', 'tertiaryColor': '#18181b'}}}%%
 graph LR
     A[BigQuery<br/>Architecture<br/>Serverless SQL] --> B[BigQuery ML<br/>SQL-Native Training<br/>+ Inference]
     B --> C[GCP ML Ecosystem<br/>Vertex AI, Dataflow,<br/>Feature Store]

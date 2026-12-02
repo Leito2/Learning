@@ -213,6 +213,7 @@
 | 🌿 | Databricks — Unified Analytics Platform | 06 > 26 |
 | 🌿 | Apache Spark — Distributed Data Processing | 06 > 27 |
 | 🌿 | BigQuery — Serverless Data Warehouse | 06 > 28 |
+| 🌿 | BigQuery cost control, ingestion (load jobs, Storage Write API) and portable SQL (DuckDB, sqlglot) | 10 > 28 > 03-05 |
 | 🌿 | Distributed ML Infrastructure (GPU clusters, scheduling) | 06 > 29 |
 | 🌿 | WebSockets (real-time ML serving, bidirectional streaming) | 06 > 30 |
 | 🌿 | FastAPI for ML (production serving patterns) | 06 > 31 |

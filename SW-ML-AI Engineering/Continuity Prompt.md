@@ -37,7 +37,7 @@ All new courses MUST prioritize the most modern, production-grade technologies.
 
 We are building an **Obsidian vault** (vault root: `C:\Users\Leito\Documents\Learning`, notes in `SW-ML-AI Engineering/`), a **Git repo** connected to `https://github.com/Leito2/Learning.git` (branch `master`). It holds compressed courses for an **AI/ML Engineer** path: **~990 notes in 17 areas, ~4,500 wikilinks**.
 
-**Current goal:** close the real-time ML + LLMOps gaps and back the CV with five measurable portfolio projects. The live plan is `Learning/PLAN - Cierre de Gaps y Proyectos.md` (Spanish): courses C1-C7, E1 (`06/19/07-09`), C10 (`10/49` gRPC), C11 (`09/46` KFP v2 + Vertex AI) and E2 (`06/20/08` judge validation) done (~59 notes); **pending: E3 `10/28/03-05` BigQuery, C8 `06/35` GraphRAG, C9 `07/20` Web Research Tooling** (~18 notes, one at a time, in that order, each right before the project that applies it).
+**Current goal:** close the real-time ML + LLMOps gaps and back the CV with five measurable portfolio projects. The live plan is `Learning/PLAN - Cierre de Gaps y Proyectos.md` (Spanish): courses C1-C7, E1 (`06/19/07-09`), C10 (`10/49` gRPC), C11 (`09/46` KFP v2 + Vertex AI) and E2 (`06/20/08` judge validation) and E3 (`10/28/03-05` BigQuery) done (~62 notes); **pending: C8 `06/35` GraphRAG, C9 `07/20` Web Research Tooling** (~15 notes, one at a time, in that order, each right before the project that applies it).
 
 **Maintenance done 2026-10-06:** 1,543 broken wikilinks repaired (unresolved 37.5% → 6.6%); the remaining ~295 point to notes that were never written.
 
@@ -157,7 +157,7 @@ SW-ML-AI Engineering/
 │   ├── 25 - BD y Message Queues    (6)
 │   ├── 26 - Databricks for ML      (5 EN)
 │   ├── 27 - Apache Spark           (6 EN)
-│   ├── 28 - BigQuery               (3 EN)
+│   ├── 28 - BigQuery               (6 EN)
 │   ├── 29 - Distributed ML Infra   (7 EN)
 │   ├── 30 - WebSockets             (5 EN)
 │   ├── 31 - FastAPI for ML         (6 EN)
