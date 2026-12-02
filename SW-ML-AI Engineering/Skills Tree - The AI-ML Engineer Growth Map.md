@@ -114,6 +114,7 @@
 | FP8 Hybrid Precision (E4M3/E5M2, Transformer Engine) | 02 > 17 | ✅ |
 | Disaggregated Serving and Edge Inference (NPU, ExecuTorch) | 02 > 17 | ✅ |
 | GraphRAG (Knowledge Graph + RAG for LLMs) | 02 > 13, 04 > 17 > 03 | ✅ |
+| GraphRAG engineering (Neo4j, GDS Leiden/PageRank, local and global search, Graphiti, evaluation) | 06 > 35 | ✅ |
 | RAGAS (RAG evaluation framework) | 02 > 12 | ✅ |
 | Semantic Search & Hybrid Retrieval | 04 > 17 > 04 | ✅ |
 | Knowledge Graphs for LLMs | 04 > 17 > 03 | ✅ |

@@ -66,7 +66,8 @@ Bienvenido al índice completo de tu ruta de aprendizaje como **AI/ML Engineer**
 ├── 26 - Multimodal Production RAG (6 — NEW — Tier-2 #5)
 ├── 27 - Portkey AI Gateway and Observability (6 — NEW — Plan X)
 ├── 33 - ML System Design Interviews (11 — English, NEW)
-└── 34 - Decision Models - System One AI (6 — English, NEW)
+├── 34 - Decision Models - System One AI (6 — English, NEW)
+└── 35 - GraphRAG and Knowledge Graph Engineering (8 — English, NEW)
 
 07 - AI Agents y Agentic Systems (50)
 ├── 11 - Fundamentos de Agentes AI (6)
@@ -246,6 +247,7 @@ Misceláneo
 | 20 | [[06 - Large Language Models/20 - vLLM Production Serving/00 - Bienvenida\|vLLM Production Serving]] | 9 | ✅ NEW | 🇪🇸 |
 | 33 | [[06 - Large Language Models/33 - ML System Design Interviews/00 - Welcome to ML System Design Interviews\|ML System Design Interviews]] | 11 | ✅ NEW | 🇬🇧 |
 | 34 | [[06 - Large Language Models/34 - Decision Models - System One AI/00 - Welcome to Decision Models\|Decision Models — System One AI]] | 6 | ✅ NEW | 🇬🇧 |
+| 35 | [[06 - Large Language Models/35 - GraphRAG and Knowledge Graph Engineering/00 - Welcome to GraphRAG and Knowledge Graph Engineering\|GraphRAG and Knowledge Graph Engineering]] | 8 | ✅ NEW | 🇬🇧 |
 
 ### 07 — AI Agents y Agentic Systems (40 notas)
 

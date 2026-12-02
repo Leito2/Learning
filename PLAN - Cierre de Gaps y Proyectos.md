@@ -59,7 +59,7 @@ Linux administration, JAX, TensorFlow, Azure y Kubernetes en los proyectos (ya h
 | Medición de latencia y load testing | ❌ | — | Dentro de C6 |
 | OpenTelemetry / Langfuse | ✅ | `09/34`, `09/36` | Reutilizar |
 | Decision models (Jev, Kev, Laya…) | ❌ | — | **Curso nuevo (C7)** |
-| GraphRAG, Neo4j, Graphiti | ❌ | `06/13/04` (1 nota) | **Curso nuevo (C8)** |
+| GraphRAG, Neo4j, Graphiti | ✅ | `06/35` (8 notas) | **C8 hecho (2026-12-02)** |
 | Búsqueda web para agentes (SearXNG, Crawl4AI, OpenAlex) | ❌ | — | **Curso nuevo (C9)** |
 | gRPC en producción (protobuf, `buf`, `grpc.aio`) | ✅ | `10/49` (7 notas) | **C10 hecho (2026-10-26)** |
 | KFP v2 y Vertex AI Pipelines | ✅ | `09/46` (6 notas) | **C11 hecho (2026-12-02)** |
@@ -165,9 +165,9 @@ Va **justo después de C1** para no perder el hilo.
 | E1 Ampliación `06/19` (gateway desde cero) | +3 | 🟠 2 | P0 |
 | E2 Ampliación `06/20` (validación de jueces) | +1 | 🟠 2 | P2 |
 | E3 Ampliación `10/28` (BigQuery) | +3 | 🟡 3 | P3 |
-| **Total** | **~62 hechas + 15 pendientes** | | |
+| **Total** | **~70 hechas + 7 pendientes** | | |
 
-### C8 · `06/35 - GraphRAG and Knowledge Graph Engineering` 🟠 Prioridad 2 → P4
+### C8 · `06/35 - GraphRAG and Knowledge Graph Engineering` ✅ (2026-12-02) → P4
 El vault solo tiene una nota de GraphRAG (`06/13/04`) y menciones sueltas de Neo4j; Graphiti y LightRAG no aparecen.
 | # | Nota | Contenido clave |
 |---|---|---|
@@ -282,7 +282,7 @@ Los cursos y los proyectos se intercalan: cada curso se escribe justo antes de u
 | **F6** ✅ | C5 Token Streaming (`10/48`) | 5 notas |
 | **F6.5** ✅ | **E3** ampliación `10/28` (BigQuery) | +3 notas |
 | **F7** | **Implementar P3** (local → GCP solo en el test final) | Repo P3 + README |
-| **F7.5** | **C8** GraphRAG (`06/35`) → **C9** Web Research Tooling (`07/20`) → **Implementar P4** (M0 ✅ hecho el 2026-10-06) | 8 + 7 notas, repo P4 + README |
+| **F7.5** | **C8** ✅ GraphRAG (`06/35`) → **C9** Web Research Tooling (`07/20`) → **Implementar P4** (M0 ✅ hecho el 2026-10-06) | 8 + 7 notas, repo P4 + README |
 | **F8** | Integración con el gateway + pruebas finales (el único momento con gasto) | Cifras finales del CV |
 | **F9** | `⏳ 16GB`: re-medir P1 con carga máxima, CDC completo en P3, Langfuse self-hosted | Cifras actualizadas |
 | **F10** | Cierre: actualizar el índice maestro, el Continuity Prompt y el Skills Tree, y **borrar este archivo** | — |
