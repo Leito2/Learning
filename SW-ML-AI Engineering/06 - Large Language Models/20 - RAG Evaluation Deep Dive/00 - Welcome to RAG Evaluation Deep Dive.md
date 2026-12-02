@@ -28,6 +28,7 @@ This is the **operational depth** that the existing [[06 - Large Language Models
 | 05 | [[06 - Large Language Models/20 - RAG Evaluation Deep Dive/05 - CI-CD Eval Pipelines - GitHub Actions Regression Detection\|CI/CD Eval]] | GitHub Actions gates, regression detection, dashboards | Gap #5 |
 | 06 | [[06 - Large Language Models/20 - RAG Evaluation Deep Dive/06 - Cost-Optimized Evaluation - Judge Selection Sampling Caching\|Cost Optimization]] | Judge model selection, sampling, cached eval | Gap #7 |
 | 07 | [[07 - Capstone - Production RAG Eval Harness\|Capstone]] | Full eval harness for the Production RAG project | Integration |
+| 08 | [[06 - Large Language Models/20 - RAG Evaluation Deep Dive/08 - Judge Validation and Evaluation at Scale\|Judge Validation at Scale]] | Kappa vs humans, judge panels, async runner with resume, gates | Judges you can trust (`judgekit`) |
 
 ## Why This Course Exists
 

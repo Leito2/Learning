@@ -91,6 +91,7 @@
 | Model Quantization (INT8, GPTQ, GGUF) | 02 > 09 > 02, 14 > 04 > 06 | ✅ |
 | Model Distillation | 02 > 09 > 02 | ✅ |
 | LLM Evaluation (MMLU, HumanEval, HELM) | 02 > 06 > 05 | ✅ |
+| Judge validation at scale (kappa vs humans, judge panels, async runner with resume) | 06 > 20 > 08 | ✅ |
 
 ### 🎯 LLM Engineering
 | Topic | Course | Status |

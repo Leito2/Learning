@@ -57,7 +57,7 @@ Bienvenido al índice completo de tu ruta de aprendizaje como **AI/ML Engineer**
 ├── 18 - TensorRT-LLM (3 — English)
 ├── 19 - LLM Gateway Patterns and LiteLLM (10 — English)
 ├── 20 - vLLM Production Serving (9)
-├── 20 - RAG Evaluation Deep Dive (8 — English, NEW — Plan I)
+├── 20 - RAG Evaluation Deep Dive (9 — English, NEW — Plan I, +08 Judge Validation)
 ├── 21 - DSPy and Prompt Compilation (8 — English, NEW — Plan K)
 ├── 22 - Instructor and Structured Generation (6 — English, NEW)
 ├── 23 - Serverless LLM Platforms and Cost Optimization (6 — NEW — Plan S/T)
@@ -241,7 +241,7 @@ Misceláneo
 | 25 | [[06 - Large Language Models/25 - AI Compliance and Governance/00 - Welcome - Why AI Compliance is the New Enterprise Blocker\|AI Compliance and Governance]] | 6 | ✅ NEW | 🇬🇧 |
 | 26 | [[06 - Large Language Models/26 - Multimodal Production RAG/00 - Welcome - Multimodal Production RAG\|Multimodal Production RAG]] | 6 | ✅ NEW | 🇬🇧 |
 | 27 | [[06 - Large Language Models/27 - Portkey AI Gateway and Observability/00 - Welcome - Portkey AI Gateway and Observability\|Portkey AI Gateway and Observability]] | 6 | ✅ NEW | 🇬🇧 |
-| 20 | [[06 - Large Language Models/20 - RAG Evaluation Deep Dive/00 - Welcome to RAG Evaluation Deep Dive\|RAG Evaluation Deep Dive]] | 8 | ✅ NEW | 🇬🇧 |
+| 20 | [[06 - Large Language Models/20 - RAG Evaluation Deep Dive/00 - Welcome to RAG Evaluation Deep Dive\|RAG Evaluation Deep Dive]] | 9 | ✅ NEW | 🇬🇧 |
 | 21 | [[06 - Large Language Models/21 - DSPy and Prompt Compilation/00 - Welcome to DSPy and Prompt Compilation\|DSPy and Prompt Compilation]] | 8 | ✅ NEW | 🇬🇧 |
 | 20 | [[06 - Large Language Models/20 - vLLM Production Serving/00 - Bienvenida\|vLLM Production Serving]] | 9 | ✅ NEW | 🇪🇸 |
 | 33 | [[06 - Large Language Models/33 - ML System Design Interviews/00 - Welcome to ML System Design Interviews\|ML System Design Interviews]] | 11 | ✅ NEW | 🇬🇧 |
