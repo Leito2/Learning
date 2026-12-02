@@ -77,7 +77,8 @@ Bienvenido al índice completo de tu ruta de aprendizaje como **AI/ML Engineer**
 ├── 15 - MCP and Agentic Protocols (6 — English)
 ├── 16 - OpenShell and Agent Sandboxes (6 — English)
 ├── 17 - Production Agent Frameworks (8 — English)
-└── 18 - LangGraph Deep Patterns (10 — English, NEW — Plan F)
+├── 18 - LangGraph Deep Patterns (10 — English, NEW — Plan F)
+└── 20 - Web Research Tooling for Agents (7 — English, NEW)
 
 08 - NLP Avanzado (17)
 ├── 15 - NLP Tradicional y Representaciones (6)
@@ -262,6 +263,7 @@ Misceláneo
 | 17 | [[07 - AI Agents y Agentic Systems/17 - Production Agent Frameworks/00 - Welcome to Production Agent Frameworks\|Production Agent Frameworks]] | 8 | ✅ NEW | 🇬🇧 |
 | 18 | [[07 - AI Agents y Agentic Systems/18 - LangGraph Deep Patterns/00 - Welcome to LangGraph Deep Patterns\|LangGraph Deep Patterns]] | 10 | ✅ NEW | 🇬🇧 |
 | 19 | [[07 - AI Agents y Agentic Systems/19 - Semantic Kernel and AutoGen Deep Dive/00 - Welcome - Why Microsoft Agentic Stack\|Semantic Kernel + AutoGen]] | 6 | ✅ NEW | 🇬🇧 |
+| 20 | [[07 - AI Agents y Agentic Systems/20 - Web Research Tooling for Agents/00 - Welcome to Web Research Tooling for Agents\|Web Research Tooling for Agents]] | 7 | ✅ NEW | 🇬🇧 |
 
 ### 08 — NLP Avanzado (17 notas)
 

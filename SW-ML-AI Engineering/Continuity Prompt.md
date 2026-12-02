@@ -37,7 +37,7 @@ All new courses MUST prioritize the most modern, production-grade technologies.
 
 We are building an **Obsidian vault** (vault root: `C:\Users\Leito\Documents\Learning`, notes in `SW-ML-AI Engineering/`), a **Git repo** connected to `https://github.com/Leito2/Learning.git` (branch `master`). It holds compressed courses for an **AI/ML Engineer** path: **~990 notes in 17 areas, ~4,500 wikilinks**.
 
-**Current goal:** close the real-time ML + LLMOps gaps and back the CV with five measurable portfolio projects. The live plan is `Learning/PLAN - Cierre de Gaps y Proyectos.md` (Spanish): courses C1-C7, E1 (`06/19/07-09`), C10 (`10/49` gRPC), C11 (`09/46` KFP v2 + Vertex AI) and E2 (`06/20/08` judge validation) E3 (`10/28/03-05` BigQuery) and C8 (`06/35` GraphRAG) done (~70 notes); **pending: C9 `07/20` Web Research Tooling** (~7 notes, one at a time, in that order, each right before the project that applies it).
+**Current goal:** close the real-time ML + LLMOps gaps and back the CV with five measurable portfolio projects. The live plan is `Learning/PLAN - Cierre de Gaps y Proyectos.md` (Spanish): courses C1-C7, E1 (`06/19/07-09`), C10 (`10/49` gRPC), C11 (`09/46` KFP v2 + Vertex AI) and E2 (`06/20/08` judge validation) E3 (`10/28/03-05` BigQuery), C8 (`06/35` GraphRAG) and C9 (`07/20` Web Research Tooling) done (~77 notes). **All gap-closing courses are written (2026-12-02);** next is implementing the projects P0-P4.
 
 **Maintenance done 2026-10-06:** 1,543 broken wikilinks repaired (unresolved 37.5% → 6.6%); the remaining ~295 point to notes that were never written.
 
@@ -125,7 +125,8 @@ SW-ML-AI Engineering/
 │   ├── 13 - Multi-Agente           (5)
 │   ├── 14 - Agentes Autonomos      (5)
 │   ├── 15 - MCP and Agentic Prot   (6 EN)
-│   └── 16 - OpenShell and Agent Sandboxes (6 EN)
+│   ├── 16 - OpenShell and Agent Sandboxes (6 EN)
+│   └── 20 - Web Research Tooling for Agents (7 EN)
 │
 ├── 08 - NLP Avanzado/                  (17 notes, Spanish)
 │

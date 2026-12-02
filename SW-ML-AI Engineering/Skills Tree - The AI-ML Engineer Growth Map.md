@@ -148,6 +148,7 @@
 | 🌿 | Agent Reflection & Self-Improvement | 03 > 14 > 02 |
 | 🌿 | MCP — Model Context Protocol (Anthropic) | 03 > 15, 14 > 06 > 01 |
 | 🌿 | LangGraph + MCP Integration | 03 > 15 |
+| 🌿 | Web research tooling for agents (SearXNG, Crawl4AI, OpenAlex, PyPI/GitHub, reranking, prompt-injection defenses) | 07 > 20 |
 | 🌿 | Computer Use (agent GUI interaction) | 03 > 15 |
 | 🌿 | Goose Agent (Block) | 14 > 06 > 02 |
 | 🌿 | Autonomous OS Interaction | 14 > 06 > 03 |
