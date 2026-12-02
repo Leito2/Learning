@@ -9,6 +9,7 @@ A gRPC service that works on your laptop is not ready for production. It also ne
 - Explain why a plain layer-4 load balancer breaks gRPC load distribution.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#111113', 'primaryColor': '#18181b', 'primaryTextColor': '#ececee', 'primaryBorderColor': '#a1a1aa', 'lineColor': '#a1a1aa', 'secondaryColor': '#18181b', 'tertiaryColor': '#18181b'}}}%%
 flowchart LR
     C[Client] -->|TLS + metadata| I1[Interceptor<br/>auth]
     I1 -->|ok| I2[Interceptor<br/>metrics + trace]
@@ -18,8 +19,8 @@ flowchart LR
     I2 -.->|span, traceparent| OT[(OTel collector)]
     HC[Health service] -->|SERVING / NOT_SERVING| O[Docker / balancer]
     RF[Reflection] -->|list services| G[grpcurl]
-    classDef k fill:#1f6feb22,stroke:#1f6feb
-    class I1,I2 k
+    classDef key fill:#2a161b,stroke:#b3364c,color:#ececee
+    class I1,I2 key
 ```
 
 > [!info] Estado 2026
@@ -146,6 +147,9 @@ Use mutual TLS (both sides present certificates) when the clients are other serv
 A gRPC channel keeps one HTTP/2 connection open for a long time and sends many calls through it. A **layer-4** (TCP) balancer chooses a server **once**, when the connection opens. Every call on that channel then goes to the same server.
 
 ¡Sorpresa! You can have 4 healthy servers behind a layer-4 balancer and see 100% of the traffic on one of them.
+
+![[10 - Cloud, Infra y Backend/49 - gRPC for ML Services in Python/assets/04-l4-vs-l7-balancing.svg|680]]
+*Same client, same four servers: the balancing decision happens once per connection (L4) or once per call (L7).*
 
 | Option | How it spreads calls |
 |--------|----------------------|

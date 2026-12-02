@@ -9,6 +9,7 @@ In gRPC the `.proto` file is the API. Write it first, generate the code from it,
 - Lint a contract and detect breaking changes with `buf`.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#111113', 'primaryColor': '#18181b', 'primaryTextColor': '#ececee', 'primaryBorderColor': '#a1a1aa', 'lineColor': '#a1a1aa', 'secondaryColor': '#18181b', 'tertiaryColor': '#18181b'}}}%%
 flowchart LR
     P[".proto<br/>contract"] -->|protoc / buf generate| C[Client stub]
     P -->|protoc / buf generate| S[Server base class]
@@ -17,8 +18,8 @@ flowchart LR
     C -->|binary message| W((wire))
     S -->|binary message| W
     B -->|fail| CI[CI blocks merge]
-    classDef g fill:#1f6feb22,stroke:#1f6feb
-    class P,B g
+    classDef key fill:#2a161b,stroke:#b3364c,color:#ececee
+    class P,B key
 ```
 
 > [!info] Estado 2026

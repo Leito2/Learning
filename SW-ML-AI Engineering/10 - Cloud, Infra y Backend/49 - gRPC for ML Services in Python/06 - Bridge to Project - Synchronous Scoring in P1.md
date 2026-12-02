@@ -9,6 +9,7 @@ You now have the pieces: contract, async server, deadlines, production features 
 - Run experiment E11 and report it honestly.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#111113', 'primaryColor': '#18181b', 'primaryTextColor': '#ececee', 'primaryBorderColor': '#a1a1aa', 'lineColor': '#a1a1aa', 'secondaryColor': '#18181b', 'tertiaryColor': '#18181b'}}}%%
 flowchart LR
     GW[Payment gateway<br/>simulated] -->|gRPC Score<br/>deadline 50 ms| SG[scoring-grpc]
     BC[High-volume caller] -->|gRPC ScoreStream<br/>micro-batches| SG
@@ -18,8 +19,8 @@ flowchart LR
     SG -->|read decision| PG[(Postgres)]
     K[Kafka] -->|async path<br/>unchanged| FL[Flink] -->|features| SC[scorer]
     SC -->|same use case| OX
-    classDef k fill:#1f6feb22,stroke:#1f6feb
-    class SG k
+    classDef key fill:#2a161b,stroke:#b3364c,color:#ececee
+    class SG key
 ```
 
 > [!info] Estado 2026

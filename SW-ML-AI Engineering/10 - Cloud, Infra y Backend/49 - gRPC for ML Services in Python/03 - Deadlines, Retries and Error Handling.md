@@ -9,6 +9,7 @@ A call without a deadline can wait forever, and a retry without a budget can mak
 - Return typed errors instead of generic exceptions.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#111113', 'primaryColor': '#18181b', 'primaryTextColor': '#ececee', 'primaryBorderColor': '#a1a1aa', 'lineColor': '#a1a1aa', 'secondaryColor': '#18181b', 'tertiaryColor': '#18181b'}}}%%
 flowchart LR
     C[Client<br/>deadline 50 ms] -->|call + remaining time| S[Server]
     S -->|time_remaining| D{Enough time<br/>for Redis?}
@@ -20,8 +21,8 @@ flowchart LR
     S -.->|UNAVAILABLE| RT{Retry?}
     RT -.->|time left + idempotent| C
     RT -.->|no time| E[DEADLINE_EXCEEDED]
-    classDef k fill:#1f6feb22,stroke:#1f6feb
-    class D,RT k
+    classDef key fill:#2a161b,stroke:#b3364c,color:#ececee
+    class D,RT key
 ```
 
 > [!info] Estado 2026

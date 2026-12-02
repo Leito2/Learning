@@ -9,6 +9,7 @@
 - Decide with a confidence interval whether a difference is real.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#111113', 'primaryColor': '#18181b', 'primaryTextColor': '#ececee', 'primaryBorderColor': '#a1a1aa', 'lineColor': '#a1a1aa', 'secondaryColor': '#18181b', 'tertiaryColor': '#18181b'}}}%%
 flowchart LR
     LG[Load generator<br/>open-loop, fixed rps] -->|JSON| R[REST<br/>FastAPI]
     LG -->|protobuf, unary| G1[gRPC unary]
@@ -18,8 +19,8 @@ flowchart LR
     G2 -->|batch| M
     M -->|results| X[Per run:<br/>p50 p95 p99<br/>rps at SLO<br/>CPU, bytes]
     X -->|repeat 3+| T[Report table<br/>+ confidence interval]
-    classDef k fill:#1f6feb22,stroke:#1f6feb
-    class LG,T k
+    classDef key fill:#2a161b,stroke:#b3364c,color:#ececee
+    class LG,T key
 ```
 
 > [!info] Estado 2026

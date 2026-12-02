@@ -9,6 +9,7 @@ A scoring service spends most of its time waiting for Redis, the network and the
 - Group stream messages into micro-batches to use batched inference.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#111113', 'primaryColor': '#18181b', 'primaryTextColor': '#ececee', 'primaryBorderColor': '#a1a1aa', 'lineColor': '#a1a1aa', 'secondaryColor': '#18181b', 'tertiaryColor': '#18181b'}}}%%
 flowchart LR
     A[Client app] -->|await stub.Score| ST[Stub]
     ST -->|one reused channel<br/>HTTP/2| SV[grpc.aio server]
@@ -18,8 +19,8 @@ flowchart LR
     Q -->|N items or T ms| MB[Micro-batch]
     MB -->|asyncio.to_thread| M
     M -->|scores| H
-    classDef k fill:#1f6feb22,stroke:#1f6feb
-    class SV,MB k
+    classDef key fill:#2a161b,stroke:#b3364c,color:#ececee
+    class SV,MB key
 ```
 
 > [!info] Estado 2026
@@ -38,6 +39,9 @@ gRPC runs over HTTP/2, so a single call can carry one message or a whole stream,
 | **Bidirectional** | many | many | `ScoreStream`: a busy caller sends and receives continuously |
 
 In the `.proto` file the keyword `stream` marks the streaming side: `rpc ScoreStream(stream ScoreRequest) returns (stream ScoreResponse);`.
+
+![[10 - Cloud, Infra y Backend/49 - gRPC for ML Services in Python/assets/02-call-types.svg|680]]
+*Same two endpoints, four shapes of conversation. One arrow is one message; crimson marks the type P1 uses for busy callers.*
 
 ## 2. An async server
 Generate the code (note 01), then subclass the generated servicer base class. Each RPC is an `async def`.

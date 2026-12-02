@@ -9,14 +9,15 @@ A payment at checkout cannot wait for a slow model. gRPC gives ML services a typ
 - Run gRPC in production and measure it against REST.
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#111113', 'primaryColor': '#18181b', 'primaryTextColor': '#ececee', 'primaryBorderColor': '#a1a1aa', 'lineColor': '#a1a1aa', 'secondaryColor': '#18181b', 'tertiaryColor': '#18181b'}}}%%
 flowchart LR
     N1[01 Protobuf<br/>contracts] -->|generated code| N2[02 Async servers<br/>and clients]
     N2 -->|calls need limits| N3[03 Deadlines, retries<br/>and errors]
     N3 -->|make it operable| N4[04 Interceptors, health<br/>and observability]
     N4 -->|prove the gain| N5[05 Benchmark<br/>REST vs gRPC]
     N5 -->|apply| N6[06 Bridge:<br/>P1 sync scoring]
-    classDef b fill:#1f6feb22,stroke:#1f6feb
-    class N6 b
+    classDef key fill:#2a161b,stroke:#b3364c,color:#ececee
+    class N6 key
 ```
 
 > [!info] Estado 2026
