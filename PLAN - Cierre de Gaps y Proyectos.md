@@ -45,20 +45,20 @@ Linux administration, JAX, TensorFlow, Azure y Kubernetes en los proyectos (ya h
 | Tema | Estado | Dónde | Acción |
 |---|---|---|---|
 | Kafka | ✅ | `10/29/01`, `10/25/04`, `09/40/*` | Reutilizar y enlazar |
-| Flink | ❌ | Solo menciones sueltas | **Curso nuevo (C1)** |
-| Spark Structured Streaming | 🟡 | `10/27/04` | Revisar y ampliar si P3 lo requiere (en C2) |
-| Bytewax / Faust | 🟡 | `09/40/01` | Profundizar en C2 |
-| Redis como online store | 🟡 | `10/25/03`, `10/42/02`, `09/27` | **Curso nuevo (C3)** |
-| Triton | 🟡 | `10/29/03` (1 nota) | **Curso nuevo (C4)** |
-| ONNX Runtime para modelos tabulares | ❌ | — | Dentro de C4 |
+| Flink | ✅ | `10/46` (8 notas) | **C1 hecho (2026-10-05)** |
+| Spark Structured Streaming | ✅ | `10/27/04`, `10/47` | **Cubierto en C2 (2026-10-05)** |
+| Bytewax / Faust | ✅ | `09/40/01`, `10/47` | **Cubierto en C2 (2026-10-05)** |
+| Redis como online store | ✅ | `09/43` (5 notas) | **C3 hecho (2026-10-06)** |
+| Triton | ✅ | `09/44` (6 notas) | **C4 hecho (2026-10-06)** |
+| ONNX Runtime para modelos tabulares | ✅ | `09/44` | **Cubierto en C4 (2026-10-06)** |
 | TorchServe / vLLM / BentoML | ✅ | `09/30`, `06/20`, `09/42` | Solo comparativa en C4 |
 | gRPC / WebSockets | ✅ | `10/31/07`, `13/02/03`, `10/30` | Reutilizar |
-| SSE (streaming de tokens) | 🟡 | Disperso | **Curso nuevo (C5)** |
+| SSE (streaming de tokens) | ✅ | `10/48` (5 notas) | **C5 hecho (2026-10-06)** |
 | Qdrant / pgvector | ✅ | `10/33`, `10/35`, `10/36` | Reutilizar |
-| Grafana / Prometheus | 🟡 | `10/23/07` | **Curso nuevo (C6)** |
-| Medición de latencia y load testing | ❌ | — | Dentro de C6 |
+| Grafana / Prometheus | ✅ | `09/45` (6 notas) | **C6 hecho (2026-10-06)** |
+| Medición de latencia y load testing | ✅ | `09/45` | **Cubierto en C6 (2026-10-06)** |
 | OpenTelemetry / Langfuse | ✅ | `09/34`, `09/36` | Reutilizar |
-| Decision models (Jev, Kev, Laya…) | ❌ | — | **Curso nuevo (C7)** |
+| Decision models (Jev, Kev, Laya…) | ✅ | `06/34` (6 notas) | **C7 hecho (2026-10-06)** |
 | GraphRAG, Neo4j, Graphiti | ✅ | `06/35` (8 notas) | **C8 hecho (2026-12-02)** |
 | Búsqueda web para agentes (SearXNG, Crawl4AI, OpenAlex) | ✅ | `07/20` (7 notas) | **C9 hecho (2026-12-02)** |
 | gRPC en producción (protobuf, `buf`, `grpc.aio`) | ✅ | `10/49` (7 notas) | **C10 hecho (2026-10-26)** |
@@ -75,7 +75,7 @@ Linux administration, JAX, TensorFlow, Azure y Kubernetes en los proyectos (ya h
 > La numeración se toma del siguiente número libre en cada módulo y se verifica antes de crear cada carpeta.
 > Cada curso se cierra con un **puente** explícito hacia el proyecto que lo aplica.
 
-### C1 · `10/46 - Apache Flink for Real-time ML` 🔴 Prioridad 1 → P1
+### C1 · `10/46 - Apache Flink for Real-time ML` ✅ (2026-10-05) → P1
 | # | Nota | Contenido clave |
 |---|---|---|
 | 00 | Welcome | Por qué Flink, mapa del curso, conexión con P1 |
@@ -87,7 +87,7 @@ Linux administration, JAX, TensorFlow, Azure y Kubernetes en los proyectos (ya h
 | 06 | Operating Flink on a Laptop | Backpressure, métricas, tuning de memoria en Docker con 8 GB, recuperación ante fallas |
 | 07 | Capstone — Kafka → Flink → Redis Feature Pipeline | Mini pipeline que P1 extiende |
 
-### C2 · `10/47 - Stream Processing Engines Compared` 🔴 Prioridad 1 → P1, P2, P3
+### C2 · `10/47 - Stream Processing Engines Compared` ✅ (2026-10-05) → P1, P2, P3
 Va **justo después de C1** para no perder el hilo.
 | # | Nota | Contenido clave |
 |---|---|---|
@@ -98,7 +98,7 @@ Va **justo después de C1** para no perder el hilo.
 | 04 | Lab — Same Pipeline, Three Engines | Kafka → features en ventana → Redis en Flink, Spark y Quix Streams, midiendo el p95 de cada uno |
 | 05 | Decision Framework and Interview Playbook | Árbol de decisión, trade-offs y cómo justificar la elección en system design |
 
-### C3 · `09/43 - Real-time Feature Serving with Redis` 🟠 Prioridad 2 → P1, P2
+### C3 · `09/43 - Real-time Feature Serving with Redis` ✅ (2026-10-06) → P1, P2
 | # | Nota | Contenido clave |
 |---|---|---|
 | 00 | Welcome | Online vs offline store; dónde encaja Redis frente a Feast |
@@ -107,7 +107,7 @@ Va **justo después de C1** para no perder el hilo.
 | 03 | Point-in-Time Correctness and Train/Serve Skew | Carreras de datos, eventos enriquecidos vs lookup, consistencia |
 | 04 | Latency Budgets for Online Serving | Presupuesto por tramo, p95/p99, conexiones y pools |
 
-### C4 · `09/44 - High-Performance Model Serving - Triton and ONNX Runtime` 🟠 Prioridad 2 → P1
+### C4 · `09/44 - High-Performance Model Serving - Triton and ONNX Runtime` ✅ (2026-10-06) → P1
 | # | Nota | Contenido clave |
 |---|---|---|
 | 00 | Welcome | El mapa de serving: in-process vs servidor de inferencia |
@@ -117,7 +117,7 @@ Va **justo después de C1** para no perder el hilo.
 | 04 | Shadow Mode and Champion/Challenger | Cómo evaluar un modelo nuevo sin afectar las decisiones |
 | 05 | Choosing a Serving Stack | Triton vs TorchServe vs vLLM vs BentoML vs in-process (enlaza los cursos existentes) |
 
-### C5 · `10/48 - LLM Token Streaming - SSE, WebSockets and gRPC` 🟡 Prioridad 3 → P3
+### C5 · `10/48 - LLM Token Streaming - SSE, WebSockets and gRPC` ✅ (2026-10-06) → P3
 | # | Nota | Contenido clave |
 |---|---|---|
 | 00 | Welcome | Por qué el streaming de tokens cambia la UX (TTFT) |
@@ -126,7 +126,7 @@ Va **justo después de C1** para no perder el hilo.
 | 03 | Cancellation, Backpressure and Errors Mid-Stream | Cliente que se desconecta, cortar la generación, errores a mitad del stream |
 | 04 | SSE vs WebSockets vs gRPC Streaming | Matriz de decisión (enlaza `10/30` y `10/31/07`) |
 
-### C6 · `09/45 - Grafana and Latency Engineering for ML Systems` 🟠 Prioridad 2 → P1, P2, P3
+### C6 · `09/45 - Grafana and Latency Engineering for ML Systems` ✅ (2026-10-06) → P1, P2, P3
 | # | Nota | Contenido clave |
 |---|---|---|
 | 00 | Welcome | De métricas sueltas a una historia de rendimiento |
@@ -136,7 +136,7 @@ Va **justo después de C1** para no perder el hilo.
 | 04 | Latency Measurement and Load Testing Methodology | p50/p95/p99, HdrHistogram, *coordinated omission*, carga por escalones, warm-up, cómo declarar el hardware |
 | 05 | LLM Observability Dashboards | Tokens, costo, TTFT, tasa de aciertos de caché, OTel + Langfuse → Grafana |
 
-### C7 · `06/34 - Decision Models - System One AI` 🟠 Prioridad 2 → P2
+### C7 · `06/34 - Decision Models - System One AI` ✅ (2026-10-06) → P2
 | # | Nota | Contenido clave |
 |---|---|---|
 | 00 | Welcome | System 1 vs System 2; tablas → XGBoost, decidir sobre texto → decision model, generar texto → LLM |
